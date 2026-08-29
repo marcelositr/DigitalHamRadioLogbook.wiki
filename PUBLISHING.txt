@@ -1,0 +1,67 @@
+DIGITAL HAM RADIO LOGBOOK - GITHUB WIKI PACKAGE
+================================================
+
+Este diretório está pronto para ser publicado na Wiki nativa do GitHub.
+
+DESTINO:
+https://github.com/marcelositr/DigitalHamRadioLogbook/wiki
+
+REPOSITÓRIO GIT DA WIKI:
+https://github.com/marcelositr/DigitalHamRadioLogbook.wiki.git
+
+PUBLICAÇÃO RECOMENDADA
+----------------------
+
+1) Descompacte este ZIP.
+
+2) Clone a Wiki:
+
+   git clone https://github.com/marcelositr/DigitalHamRadioLogbook.wiki.git
+
+   Se o GitHub ainda não tiver inicializado o repositório da Wiki, abra a aba
+   Wiki no navegador, crie/salve uma Home temporária uma única vez e tente
+   clonar novamente.
+
+3) Entre no clone:
+
+   cd DigitalHamRadioLogbook.wiki
+
+4) Faça um backup de qualquer conteúdo já existente, se necessário.
+
+5) Copie TODOS os arquivos .md deste pacote para a raiz do clone da Wiki.
+
+   Exemplo, partindo do diretório pai:
+
+   cp DigitalHamRadioLogbook.wiki-package/*.md DigitalHamRadioLogbook.wiki/
+
+   Ajuste o nome do diretório conforme onde você descompactou o ZIP.
+
+6) Confira:
+
+   git status
+   git diff --stat
+   git diff
+
+7) Publique:
+
+   git add -A
+   git commit -m "docs: build complete project wiki"
+   git push
+
+ARQUIVOS ESPECIAIS
+------------------
+Home.md      -> página inicial
+_Sidebar.md  -> menu lateral global
+_Footer.md   -> rodapé global
+
+VALIDAÇÃO
+---------
+O pacote foi validado antes da compactação:
+- todos os links internos de páginas apontam para arquivos existentes;
+- Home, Sidebar e Footer estão presentes;
+- nomes de arquivos seguem formato compatível com GitHub Wiki.
+
+NOTA
+----
+PUBLISHING.txt e MANIFEST.txt são auxiliares do pacote. Não precisam ser
+copiados para o repositório .wiki.git. Copie apenas os arquivos *.md.
